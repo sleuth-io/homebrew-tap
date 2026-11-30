@@ -5,21 +5,21 @@
 class Sx < Formula
   desc "Your team's private npm for AI assets - skills, MCP configs, commands, and more"
   homepage "https://github.com/sleuth-io/sx"
-  version "2.3.9"
+  version "2.3.10"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.9/sx_Darwin_x86_64.tar.gz"
-      sha256 "0104bd3f7af68e0df75cfbb29d5698e483a4a282a27be4ebd5d86266a7d8ab1d"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Darwin_x86_64.tar.gz"
+      sha256 "7db36e95f55e634df451b05cb4a9efd0ca2c15ef37521f91f1438f219219be8c"
 
       define_method(:install) do
         bin.install "sx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.9/sx_Darwin_arm64.tar.gz"
-      sha256 "fe5061e806c68a3608bd661578cbde29fa3959a3eb61ea3b36774971e55ceece"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Darwin_arm64.tar.gz"
+      sha256 "0de978deff6ee52ddfc7e30058b7d081d9bbf6974abd076643b22ce4ce8160b0"
 
       define_method(:install) do
         bin.install "sx"
@@ -29,15 +29,15 @@ class Sx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.9/sx_Linux_x86_64.tar.gz"
-      sha256 "36d518532b4bd03f8e43e69820ffa2048c20623a9e2042187f5152c8b66ef501"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Linux_x86_64.tar.gz"
+      sha256 "b052333c0cfece8d2bb73aa60effbc2699bda20ab6375a8c56ddec7a8a5a92ed"
       define_method(:install) do
         bin.install "sx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.9/sx_Linux_arm64.tar.gz"
-      sha256 "7f43ef4aa62819db0714e4d4b6ba7efe915dfecaf1afac7dca789ca9247886b3"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Linux_arm64.tar.gz"
+      sha256 "f49380b755289967e30fd8239318346210047aa800cbb0b889dbab47bb603178"
       define_method(:install) do
         bin.install "sx"
       end
