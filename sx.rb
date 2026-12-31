@@ -5,21 +5,21 @@
 class Sx < Formula
   desc "Your team's private npm for AI assets - skills, MCP configs, commands, and more"
   homepage "https://github.com/sleuth-io/sx"
-  version "2.3.10"
+  version "2.3.11"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Darwin_x86_64.tar.gz"
-      sha256 "7db36e95f55e634df451b05cb4a9efd0ca2c15ef37521f91f1438f219219be8c"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.11/sx_Darwin_x86_64.tar.gz"
+      sha256 "7b5107cb1c7265f348fdac4ebc1966bd38278344491e413edefea19ba1010bcb"
 
       define_method(:install) do
         bin.install "sx"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Darwin_arm64.tar.gz"
-      sha256 "0de978deff6ee52ddfc7e30058b7d081d9bbf6974abd076643b22ce4ce8160b0"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.11/sx_Darwin_arm64.tar.gz"
+      sha256 "ff19c41e69e30525b9de549c067727c31e2ae0fffe6f22e5a3956ca87fdd265b"
 
       define_method(:install) do
         bin.install "sx"
@@ -29,15 +29,15 @@ class Sx < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Linux_x86_64.tar.gz"
-      sha256 "b052333c0cfece8d2bb73aa60effbc2699bda20ab6375a8c56ddec7a8a5a92ed"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.11/sx_Linux_x86_64.tar.gz"
+      sha256 "8077d976c6922df0e3019f2ca3e3f2e924d8bf5543c3547d118e2d3e5ce58989"
       define_method(:install) do
         bin.install "sx"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/sleuth-io/sx/releases/download/v2.3.10/sx_Linux_arm64.tar.gz"
-      sha256 "f49380b755289967e30fd8239318346210047aa800cbb0b889dbab47bb603178"
+      url "https://github.com/sleuth-io/sx/releases/download/v2.3.11/sx_Linux_arm64.tar.gz"
+      sha256 "f0fbba5980a44a17384257f9785a1e6277131f06226c2dd10d204c4d71e7216e"
       define_method(:install) do
         bin.install "sx"
       end
@@ -45,7 +45,7 @@ class Sx < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       To let Homebrew manage updates, disable sx's auto-updater by adding
       to your shell profile:
 
